@@ -1,0 +1,21 @@
+id,name,grade,subject,email
+1,Ahmed_Ali,85.5,Parallel Computing,ahmed@university.edu
+2,Sara_Mohamed,92.0,Data Structures,sara@university.edu
+3,Omar_Hassan,45.0,Algorithms,omar@university.edu
+4,Fatima_Karim,78.5,Database,fatima@university.edu
+5,Ali_Youssef,55.0,Networks,ali@university.edu
+6,Nour_Ahmed,95.0,Parallel Computing,nour@university.edu
+7,Hassan_Omar,38.0,Operating Systems,hassan@university.edu
+8,Mona_Ali,82.0,Data Structures,mona@university.edu
+9,Youssef_Tariq,71.5,Algorithms,youssef@university.edu
+10,Layla_Rania,88.0,Database,layla@university.edu
+11,Karim_Nour,INVALID_GRADE,Networks,karim@university.edu
+12,Dina_Hassan,65.0,Parallel Computing,dina@university.edu
+13,Tariq_Mohamed,49.5,Data Structures,tariq@university.edu
+14,Rania_Ali,91.0,Algorithms,rania@university.edu
+15,Ahmed_Omar,77.0,Database,ahmed2@university.edu
+16,Mohamed_Sara,33.0,Networks,mohammed@university.edu
+17,Sara_Karim,86.5,Operating Systems,sara2@university.edu
+18,Omar_Fatima,93.5,Parallel Computing,omar2@university.edu
+19,Fatima_Ali,62.0,Data Structures,fatima2@university.edu
+20,Ali_Nour,74.0,Algorithms,ali2@university.edu
